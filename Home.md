@@ -2,9 +2,9 @@
 
 ## Beschreibung
 
-Schnelle Fouriertransformation nach dem Algorithmus von Cooley und Tukey. Der Algorithmus ist beispielsweise in dem Buch von Hüttenhofer, Lesch und Peyerimhoff (1.) zu finden.
+Schnelle Fouriertransformation nach dem Algorithmus von Cooley und Tukey. Der Algorithmus ist beispielsweise in dem Buch von Hüttenhofer, Lesch und Peyerimhoff (1.) zu finden. Im wesentlichen wurden die Codeabschnitte von dort benutzt.
 
-Das Projekt ist einfaches Übungsprojekt, um C++11/14 und Multithreading zu üben. Für die C++-Programmierung wurden die Bücher von R. Grimm (2.) und U. Breymann (3.) herangezogen.
+Das Projekt ist einfaches Übungsprojekt, um C++11/14 und Multithreading zu üben. Für die C++-Programmierung wurden die Bücher von R. Grimm (2.) und U. Breymann (3.) herangezogen. Z.T. wurde Code aus diesen Büchern benutzt.
 
 Einschränkungen: 
 1. Der Build läuft mit dem MS Visual C++-Compiler, aber möglicherweise nur dort. Im Quellcode wurden Templates innerhalb der Hauptklasse verwendet. Das handhaben die verschiedenen Compiler unterschiedlich. Eventuell funktioniert es auch mit Clang.
